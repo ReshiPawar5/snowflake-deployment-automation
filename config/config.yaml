@@ -1,0 +1,15 @@
+dev:
+  user: rpawar
+  password: "Happynewyear@2026"
+  account: njbohqq-im67636
+  warehouse: COMPUTE_WH
+  database: AIR_BNB
+  schema: PUBLIC
+
+prod:
+  user: rpawar
+  password: "Happynewyear@2026"
+  account: njbohqq-im67636
+  warehouse: COMPUTE_WH
+  database: AIR_BNB
+  schema: PUBLIC
