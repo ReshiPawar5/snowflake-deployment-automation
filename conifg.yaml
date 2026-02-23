@@ -1,0 +1,8 @@
+database:
+   name: reshi
+   schema: qwe
+snowflake:
+    accoount: abc
+    user: admin
+    warehouse: lt_whs
+
