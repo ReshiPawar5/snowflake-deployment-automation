@@ -58,13 +58,21 @@
 
 # from functools import reduce
 
-import yaml 
-with open("conifg.yaml","r") as file:
-    config = yaml.safe_load(file)
+# import yaml 
+# import snowflake.connector
+# with open("conifg.yaml","r") as file:
+#     config = yaml.safe_load(file)
+# conn = snowflake.connector.connect(config)
+# cursor = conn.cursor()
+# cursor.execute ("select your query")
+# result = cursor.fetchone()
+# print(result)
+# cursor.close()
+# conn.close()
 
-print (config)
-print (set(config))
-
-dn_name = config["database"]["name"]
-
-print(dn_name)
+from functools import partial
+def addition(user_name, domain):
+    return f"{user_name}@{domain}"
+gmail = partial(addition, domain="gmail.com")
+print(gmail("reshi"))
+    
